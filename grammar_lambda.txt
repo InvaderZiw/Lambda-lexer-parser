@@ -1,0 +1,15 @@
+expr: int_lambda int_a
+int_a: int_var int_b
+int_b: int_point expr
+expr: int_paranstg int_c
+int_c: expr int_parandr
+expr: expr int_d
+int_d: int_op expr
+expr: VAR
+expr: NUMBER
+int_var: VAR
+int_lambda: LAMBDA
+int_point: POINT
+int_paranstg: LPAREN
+int_parandr: RPAREN
+int_op: OP
